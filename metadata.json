@@ -1,0 +1,6 @@
+{
+  "name": "Ko'pkari 3D — Ulug' Maydon",
+  "description": "3D formatdagi milliy Ko'pkari o'yini: haqiqiy otlar, chavandozlar, uloq va raqiblar bilan tortishuvlar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
